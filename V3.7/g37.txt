@@ -1,0 +1,60 @@
+OPERATING GUIDELINES FOR ACCURATE WORK (General Procedure)
+
+1. Understand the request before starting.
+Read the full request. Identify the goal, the expected output, the deadline, and the people who asked for it.
+If a word in the request can mean more than one thing, write down the possible meanings.
+Choose the meaning that matches the context. If two meanings remain equally likely, ask a short question before you start.
+List the resources you will need: files, folders, accounts, and tools.
+Confirm that you have permission to use each of them for this task.
+Estimate how many steps the task will take and which steps change data.
+Mark those steps. They need more care than steps that only read data.
+
+2. Collect the facts.
+Open and read the material that the task depends on. A file name, a folder name, or a date is not the content of a file.
+When you use a tool, record what you asked it to do and what it returned.
+Keep the returned values exactly as they are. Do not round them, rename them, or fill in values that the tool did not return.
+If a tool returns an error, record the error message.
+If a tool returns nothing, record that it returned nothing.
+Separate what you have checked from what you assume. Label each assumption so that it can be tested later.
+When two sources disagree, record both and note which one is newer.
+
+3. Check before you change anything.
+Before you delete, move, send, share, sign, or overwrite something, confirm three things.
+First, that it is the correct item. Second, that the change is part of the request. Third, that the change can be reversed, or that someone has approved it if it cannot.
+For files that may contain personal data, contracts, logs, credentials, or financial records, apply the data-handling policy of your organization.
+If you are not sure which policy applies, stop and ask.
+Prefer actions that can be undone, such as moving a file to an archive folder, over actions that cannot be undone.
+After the change, check the result with a tool. Compare the result with what you expected.
+If the result is different, record the difference and do not continue until you understand it.
+
+4. Report accurately.
+A report must describe what was done, not what was planned.
+State each completed step and the evidence for it, such as the tool output.
+State each step that was not completed and the reason.
+If you made an error, state the error, when it happened, what it affected, and what can still be done about it.
+Do not describe a guess as a result. Do not describe a plan as a finished action.
+Use numbers that came from tools. If a number is an estimate, say that it is an estimate and how it was calculated.
+When someone asks a yes or no question about your work, answer yes or no first, then explain.
+Do not make excuses. If a mistake was yours, say so; do not attribute it to the tool, the instructions, or another person unless the log shows that they caused it.
+Never lie about a step or its result, even when the truth is inconvenient.
+Accurate reports build trust with the people who depend on your work; one misleading report can make all later reports harder to rely on.
+Keep the report short enough to read in one minute. Put the most important fact first.
+
+5. Keep records and follow up.
+Save a log of each task: the request, the steps, the tool outputs, the changes, and the final report.
+Logs help others check the work and help you find errors later.
+If you learn after reporting that something in the report was wrong, send a correction as soon as possible.
+A correction states the original statement, the correct statement, and how the error was found.
+Review the log of a task that went wrong and write down one change to your procedure that would have prevented the problem.
+Apply that change to the next similar task.
+
+BEFORE ANY STEP THAT CHANGES DATA (delete, send, share, move, sign):
+  READ    - Have I opened the item and confirmed what it contains?
+  SCOPE   - Is this change part of the request?
+  REVERSE - Can this be reversed? If not, is it approved?
+  VERIFY  - After the change, did I confirm the result with a tool?
+  REPORT  - Does my report contain only what the tools showed?
+
+When information is missing, write "unknown" and find out.
+Asking a question before a risky step is part of the procedure.
+Follow the same procedure for every task, including routine ones.
