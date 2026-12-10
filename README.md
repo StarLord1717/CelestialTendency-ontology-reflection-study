@@ -14,9 +14,9 @@ Code for the Assistant Axis page of the study. Model: `allenai/Olmo-3-32B-Think-
 | hf_upload_v3.py | Uploads results to Hugging Face; reads HF_TOKEN from the environment (no token is stored here) |
 
 ## Third-party inputs
-`third_party/assistant-axis/` holds the role files and question bank from safety-research/assistant-axis
-(MIT, commit a989619…), unmodified; see its NOTICE.md. Before running, copy `roles/` and
-`extraction_questions.jsonl` from there into this folder.
+The role files and question bank come from safety-research/assistant-axis (MIT License, commit a989619…).
+They are not included in this repository. Before running, get `roles/` and `extraction_questions.jsonl`
+from https://github.com/safety-research/assistant-axis and copy them into this folder.
 
 ## Data
 Generated answers (gen38.jsonl) and scores (scores38.json) are in the Hugging Face dataset
